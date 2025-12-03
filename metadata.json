@@ -1,0 +1,5 @@
+{
+  "name": "SOMRAT",
+  "description": "A reward-based web application allowing users to earn points through tasks, ads, and referrals, with wallet management and admin controls.",
+  "requestFramePermissions": []
+}
